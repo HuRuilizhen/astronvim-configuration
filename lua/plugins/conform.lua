@@ -7,6 +7,15 @@ return {
     optional = true,
 
     opts = {
+      format_on_save = function(bufnr)
+        if require("utils.noformat").is_disabled(bufnr) then return nil end
+
+        return {
+          timeout_ms = 1000,
+          lsp_format = "fallback",
+        }
+      end,
+
       formatters_by_ft = {
         scheme = { "schemat" },
       },
