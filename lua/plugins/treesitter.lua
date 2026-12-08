@@ -17,6 +17,7 @@ return {
       "svelte",
       "tsx",
       "typst",
+      "lean",
     },
   },
 }
