@@ -7,16 +7,14 @@ return {
     dependencies = {
       "nvim-lua/plenary.nvim",
     },
-    init = function()
-      vim.g.lean_config = {
-        mappings = true,
-        abbreviations = {
-          builtin = true,
-        },
-        infoview = {
-          autoopen = false,
-        },
-      }
-    end,
+    opts = {
+      mappings = true,
+      abbreviations = {
+        builtin = true,
+      },
+      infoview = {
+        autoopen = false,
+      },
+    },
   },
 }
